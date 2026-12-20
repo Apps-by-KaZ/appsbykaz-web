@@ -1,0 +1,72 @@
+{
+  "_comment": "Hodnoceni / Ratings. Vsechny hodnoty jsou zamerne null: dokud neni skutecna hodnota, slot na webu zustane skryty. Nikdy sem nepisat odhady ani vymyslene hodnoty. Format: rating = cislo 0-5, count = cele cislo (pocet hodnoceni), url = odkaz na zdroj. Tento soubor muze v budoucnu plnit Netlify funkce (viz README.md).",
+  "updated": null,
+  "apps": {
+    "shelfkin-town": {
+      "sources": [
+        {
+          "source": "Google Play",
+          "rating": null,
+          "count": null,
+          "url": null
+        },
+        {
+          "source": "App Store",
+          "rating": null,
+          "count": null,
+          "url": null
+        },
+        {
+          "source": "Facebook",
+          "rating": null,
+          "count": null,
+          "url": null
+        }
+      ]
+    },
+    "sycak-lasicak": {
+      "sources": [
+        {
+          "source": "Google Play",
+          "rating": null,
+          "count": null,
+          "url": null
+        },
+        {
+          "source": "App Store",
+          "rating": null,
+          "count": null,
+          "url": null
+        },
+        {
+          "source": "Facebook",
+          "rating": null,
+          "count": null,
+          "url": null
+        }
+      ]
+    },
+    "truelines": {
+      "sources": [
+        {
+          "source": "Google Play",
+          "rating": null,
+          "count": null,
+          "url": null
+        },
+        {
+          "source": "App Store",
+          "rating": null,
+          "count": null,
+          "url": null
+        },
+        {
+          "source": "Facebook",
+          "rating": null,
+          "count": null,
+          "url": null
+        }
+      ]
+    }
+  }
+}
